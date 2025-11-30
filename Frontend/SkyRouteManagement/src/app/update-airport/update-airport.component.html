@@ -1,0 +1,38 @@
+<div class="form-group col-md-6 offset-md-3">
+    <h3> Update-Airport-Details </h3>
+    <form (ngSubmit) = "onSubmit()">
+    
+        <div >
+            <label> AirportCode</label>
+            <input type="text" class ="form-control" airportId = "airportCode"
+                [(ngModel)] = "airport.airportCode" name = "airportCode">
+        </div>
+    
+        <div >
+            <label> AirportName</label>
+            <input type="text" class ="form-control" airportId = "airportName"
+                [(ngModel)] = "airport.airportName" name = "airportName">
+        </div>
+
+		
+		
+           
+		
+		 <div >
+            <label> AirportCity</label>
+            <input type="text" class ="form-control" airportId = "airportCity"
+                [(ngModel)] = "airport.airportCity" name = "airportCity">
+        </div>
+		
+		 <div >
+            <label> AirportCountry</label>
+            <input type="text" class ="form-control" airportId = "airportCountry"
+                [(ngModel)] = "airport.airportCountry" name = "airportCountry">
+        </div>
+
+       
+        
+        <br><button class = "btn btn-success" type ="submit">Submit</button>
+    
+    </form>
+    </div>

@@ -1,0 +1,62 @@
+/* Flight form container */
+.flight-form {
+  
+    background-color:  rgba(72, 141, 68, 0.693); /* Replace with your image URL */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Keeps the background image fixed while scrolling */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(248, 241, 241, 0.5);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* Flight form header */
+  .flight-form h3 {
+    text-align: center;
+    color: black;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* Input labels with icons */
+  .flight-form label {
+    position: relative;
+    display: block;
+    margin-bottom: 10px;
+    color: #100f0f;
+  }
+  
+  .flight-form label i {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+  }
+  
+  /* Input fields */
+  .flight-form .form-control {
+    background:   #d4cd436b; /* Semi-transparent white background */
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    color: white;
+  }
+  
+  /* Submit button */
+  .flight-form button.btn-success {
+    background-color: #28a745; /* Green color for the button */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Add a transition effect */
+  }
+  
+  /* Hover effect for the submit button */
+  .flight-form button.btn-success:hover {
+    background-color: #218838; /* Darker green on hover */
+  }
+  

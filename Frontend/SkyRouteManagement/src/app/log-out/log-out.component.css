@@ -1,0 +1,45 @@
+/* Base styling for the container */
+.container {
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+  }
+  
+  /* Card styling */
+  .card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    background-color:	 rgb(72, 141, 68);
+    opacity: 0;  /* set initial opacity to 0 for animation */
+    animation: fadeIn 1s forwards;  /* apply the fade-in animation */
+  }
+  
+  .card-header {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+  
+  /* Button styling */
+  button {
+    padding: 10px 20px;
+    background-color:  rgb(72, 141, 68);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: rgb(72, 141, 68);
+  }
+  
+  /* Keyframe Animation for fade-in effect */
+  @keyframes fadeIn {
+    to {
+        opacity: 1;  /* set final opacity to 1 */
+    }
+  }

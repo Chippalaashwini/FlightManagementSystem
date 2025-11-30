@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2? family-Poppins: wght@300;400; 500; 600; 700; 800;900& display-swap');
+
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color:rgba(72, 141, 68, 0.693); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+    width: 460px;
+    padding: 50px;
+    animation: cardAnimation 0s ease-in-out infinite alternate;
+}
+
+h2 {
+    text-align: center;
+    color:  #333;
+}
+
+/* Style for form elements */
+input[type="text"],
+input[type="date"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 5px;
+    border: none;
+    border-bottom: 1px solid #fffefe; /* Add an underline */
+    border-radius: 0;
+    background-color: transparent;
+    outline: none;
+    transition: border-color 0.3s; /* Add transition for hover effect */
+}
+
+input[type="text"]:hover,
+input[type="date"]:hover,
+input[type="email"]:hover,
+input[type="password"]:hover,
+textarea:hover {
+    border-color: #666; /* Change border color on hover */
+}
+
+/* Rest of your existing styles for form elements go here */
+
+/* Animation */
+@keyframes cardAnimation {
+    0% {
+        transform: translateX(5px);
+    }
+    100% {
+        transform: translateX(-5px);
+    }
+}
+/* Change the placeholder text color for the email input field */
+.input-xlarge::placeholder {
+    color:whitesmoke; /* Replace with your desired text color code */
+  }
+  .input-xlarge {
+    color:whitesmoke; /* Replace with your desired text color code */
+  }
+
+  .control-label {
+    color:#333; /* Replace with your desired text color code */
+  }
+  .fw-bold {
+    font-weight: bold;
+}
+label {
+    font-weight: bold;
+}
+.mb-0 {
+    text-align: center;
+    
+}/* Add this CSS in your stylesheet */
+
+.btn-custom {
+    background-color: whitesmoke; /* Change to your desired background color */
+    color:  #333; /* Change to your desired text color */
+    width: 360px; /* Adjust the width as needed */
+    /* Add any additional styles you want for the button */
+}
+
+  
+
+  
+  
+ 

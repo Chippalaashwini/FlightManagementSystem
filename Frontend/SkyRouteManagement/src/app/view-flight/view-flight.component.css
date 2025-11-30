@@ -1,0 +1,46 @@
+
+
+.animated-card {
+    background-color: rgba(72, 141, 68, 0.823);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 40px; /* Decreased padding */
+    border-radius: 5px; /* Adjusted border radius */
+    position: relative;
+    overflow: hidden;
+    width: 200%; /* Adjusted card width */
+    max-width: 450px; /* Added max-width to limit card size */
+    margin: 0 auto; /* Center the card horizontally */
+}
+
+  
+  /* Flight form header */
+  .animated-card h3 {
+    text-align: center;
+    color: black;
+    margin-bottom: 20px;
+   
+  }
+  
+        /* Keyframes for the slide-in animation */
+        @keyframes slide-in {
+            0% {
+                transform: translateY(-20px);
+                opacity: 0;
+            }
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Style for labels */
+        .animated-card label {
+            font-weight: bold;
+            margin-right: 5px;
+        }
+        .white-text {
+            color: white;
+          }
+          

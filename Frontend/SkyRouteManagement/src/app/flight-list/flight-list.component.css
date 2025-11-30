@@ -1,0 +1,128 @@
+.dropbtn:after {
+  content: ' »'; /* You can change the content to any symbol you want */
+  display: inline-block;
+  margin-left: 3px; /* Adjust the margin as needed for spacing */
+}
+
+
+
+.dropbtn {
+  background-color: #c3fbfb08;
+  color: black;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color:  rgb(72, 141, 68);
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px  #d4cd436b;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color:  #d4cd436b;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Add this CSS to show dropdown content on hover of the dropdown button */
+.dropdown:hover .dropbtn {
+  background-color:#d4cd436b;
+  cursor: pointer;
+}
+  
+  /* Style for the table */
+.table {
+  border-radius: 0;
+  overflow: hidden;
+}
+
+/* Style for table headers */
+.table th {
+  
+  color: rgb(36, 34, 34);
+  background-color:  rgba(72, 141, 68, 0.693);
+}
+
+/* Style for table rows */
+.table tbody tr {
+  transition: background-color 0.3s;
+  background-color:  rgba(72, 141, 68, 0.693);
+  color: #f1f1f1;
+}
+
+/* Style for table rows on hover */
+.table tbody tr:hover {
+  background-color: #d4cd436b;
+}
+
+/* Style for table row actions */
+.table tbody tr td button {
+  margin-right: 5px;
+}
+
+/* Style for the icons inside buttons */
+.btn i {
+  margin-right: 5px;
+}
+
+/* Add a transition for smooth animation */
+.animated-button {
+  color: whitesmoke;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Change the background color and add a slight scale transformation on hover */
+.animated-button:hover {
+  background-color: #d4cd436b; /* Change to your desired hover color */
+  transform: scale(1.05); /* Adjust the scale factor as needed */
+  color: whitesmoke;
+}
+
+/* Add this CSS to your component's CSS file or global CSS file */
+.form-control {
+
+  background-color: #d4cd436b ; /* Set your desired background color */
+  border: 1px solid whitesmoke; /* Add a border */
+  border-radius: 5px; /* Add rounded corners */
+  transition: background-color 0.3s ease; /* Add animation for background color change */ 
+}
+/* Change the focus color of the input field (when clicked) */
+.form-control:focus {
+  background-color: #d4cd436b; /* Background color on focus */
+  border: 1px solid  #d4cd436b; /* Border color on focus */
+}
+
+
+.btn {
+  transition: background-color 0.3s ease; /* Add animation for background color change */
+  background-color: rgba(72, 141, 68, 0.693);
+  border: 1px solid whitesmoke; /* Add a border */
+  color:black; /* Text color */
+  
+}
+/* Change the color of the button on hover */
+.btn:hover {
+  background-color:  #d4cd436b; /* Background color on hover */
+  border: 1px solid  #d4cd436b; /* Border color on hover */
+}
+
+

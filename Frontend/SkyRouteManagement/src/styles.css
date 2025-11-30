@@ -1,0 +1,10 @@
+
+body{
+    width:100vw;
+    height: 100vh;
+    background: url('https://img.freepik.com/premium-photo/world-tourism-day-generates-travel-3d-illustrationsai-generated_919582-4969.jpg?w=1060');
+    background-size:cover;
+    background-attachment: fixed;
+    background-color: rgba(255, 127, 232, 0.053)
+
+}

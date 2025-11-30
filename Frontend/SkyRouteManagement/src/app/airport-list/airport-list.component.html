@@ -1,0 +1,68 @@
+<h2> Airport List </h2>
+
+<div class="list row">
+    <div class="col-md-8">
+      <div class="input-group mb-3">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Search by Airport name"
+          [(ngModel)]="airportName"
+        />
+        <div class="input-group-append">
+          <button
+            class="btn btn-outline-secondary"
+            type="button"
+            (click)="searchByName()"
+          >
+            Search
+          </button>
+        </div>
+      </div>
+    </div>
+</div>
+
+
+
+<table class = "table table-striped">
+    <thead>
+        <tr>
+            <th>AirportCode</th>
+            <th> AirportName </th>
+         
+            <th> AirportCity   </th>
+            <th> AirportCountry</th>
+            <th> Actions</th>
+           
+           
+           
+            
+            
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor = "let airport of airports" >
+            <td> {{ airport.airportCode }} </td>
+            <td> {{ airport.airportName }} </td>
+            <td> {{ airport.airportCity }} </td>
+            <td> {{ airport.airportCountry}} </td>
+            
+          
+            
+            
+            
+            
+
+            <td>
+               <button (click) = "updateAirport(airport.airportId)" class = "btn btn-info"><i class="bi bi-pencil"></i> </button>
+                <button (click) = "deleteAirport(airport.airportId)" class = "btn btn-danger"><i class="bi bi-trash"></i></button>
+                <button (click) = "viewAirport(airport.airportId)" class = "btn btn-info"><i class="bi bi-eye"></i></button> 
+            </td>
+        </tr>
+        <tr *ngIf="airports.length !== 0">
+          <button class="m-3 btnOne btn-sm btn-danger" (click)="removeAllAirports()">
+                Remove All
+              </button>
+        </tr>
+    </tbody>
+  </table>

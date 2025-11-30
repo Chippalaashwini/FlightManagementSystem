@@ -1,0 +1,38 @@
+<div class="form-group col-md-6 offset-md-3">
+    <h3> Update-Company-Details </h3>
+    <form (ngSubmit) = "onSubmit()">
+    
+        <div >
+            <label> CompanyName</label>
+            <input type="text" class ="form-control" companyId = "companyName"
+                [(ngModel)] = "flightCompany.companyName" name = "companyName">
+        </div>
+    
+        <div >
+            <label> FounderName</label>
+            <input type="text" class ="form-control" companyId = "founderName"
+                [(ngModel)] = "flightCompany.founderName" name = "founderName">
+        </div>
+
+		
+		
+           
+		
+		 <div>
+            <label> EstablishedYear</label>
+            <input type="text" class ="form-control" companyId = "establishedYear"
+                [(ngModel)] = "flightCompany.establishedYear" name = "establishedYear">
+        </div>
+		
+		 <div >
+            <label> YearsOfService</label>
+            <input type="text" class ="form-control" companyId = "yearsOfService"
+                [(ngModel)] = "flightCompany.yearsOfService" name = "yearsOfService">
+        </div>
+
+       
+      
+        <br><button class = "btn btn-success" type ="submit">Submit</button>
+    
+    </form>
+    </div>

@@ -1,0 +1,82 @@
+<h2> Flight List </h2>
+
+
+<div class="list row">
+  <div class="col-md-8">
+    <div class="input-group mb-3">
+      <input type="text" class="form-control" placeholder="Search by flight name" [(ngModel)]="flightName" />
+      <div class="input-group-append">
+        <button class="btn btn-outline-secondary" type="button" (click)="searchByName()">
+          Search
+        </button>
+      </div>
+    </div>
+  </div>
+  </div>
+  
+    
+  <div class="dropdown" >
+    <button class="dropbtn">SortBy</button>
+    <div class="dropdown-content">
+      <a (click)="getFlightsBySorting('ticketCostLow')">Cost (low-high)</a>
+      <a (click)="getFlightsBySorting('ticketCostHigh')">Cost (high-low)</a>
+      <a (click)="getFlightsBySorting('ratingLow')">Rating (low-high)</a>
+      <a (click)="getFlightsBySorting('ratingHigh')">Rating (high-low)</a>
+    </div>
+  </div>
+
+  <div class="dropdown" >
+    <button class="dropbtn " type="button">Type of Flight</button>
+    <div class="dropdown-content" >
+      <a class="dropdown-item" (click)="getIsDomestic()">Domestic Flights</a>
+      <a class="dropdown-item" (click)="getNonDomestic()">Non-Domestic Flights</a>
+    </div>
+  </div>
+  
+ 
+
+  
+  
+  <table class="table table-striped">
+    
+    <thead>
+      <tr>
+        <th> FlightName</th>
+        <th> FlightNumber </th>
+        <th> ClassOfJourney</th>
+        <th> Source</th>
+        <th> Destination</th>
+        <th> TicketCost</th>
+        <th> IsDomestic</th>
+        <th> Rating </th>
+        <th> Actions</th>
+
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let flight of flights">
+        <td> {{ flight.flightName }} </td>
+        <td> {{ flight.flightNumber }} </td>
+        <td> {{ flight.classOfJourney }} </td>
+        <td> {{ flight.source }} </td>
+        <td> {{ flight.destination }} </td>
+        <td> {{ flight.ticketCost }} </td>
+        <td> {{ flight.isDomestic }} </td>
+        <td> {{ flight.rating }} </td>
+
+
+        <td>
+          <button (click)="viewFlight(flight.flightId)" class="btn btn-info" > <i class="bi bi-eye"></i></button><br>
+          <button (click)="deleteFlight(flight.flightId)" class="btn btn-danger" > <i class="bi bi-trash-fill"></i></button><br>
+          <button (click)="updateFlight(flight.flightId)" class="btn btn-info" ><i class="bi bi-pencil-square"></i></button>
+
+         
+        </td>
+      </tr>
+      <tr *ngIf="flights.length !== 0">
+        <button class="m-3 btnOne btn-sm btn-danger" (click)="removeAllFlights()">
+          Remove All
+        </button>
+      </tr>
+    </tbody>
+  </table>

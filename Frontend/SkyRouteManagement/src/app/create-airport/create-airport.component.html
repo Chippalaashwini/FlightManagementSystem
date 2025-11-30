@@ -1,0 +1,26 @@
+<div class="col-md-6 offset-md-3 flight-form">
+    <h3>Add Airport</h3>
+    <form (ngSubmit)="onSubmit()">
+
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> AirportCode</label>
+            <input type="text" class="form-control" id=" airportCode" [(ngModel)]="airports.airportCode" name=" airportCode">
+        </div>
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> AirportName </label>
+            <input type="text" class="form-control" id=" airportName" [(ngModel)]="airports.airportName" name=" airportName">
+        </div>
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> AirportCity</label>
+            <input type="text" class="form-control" id="airportCity" [(ngModel)]="airports.airportCity" name="airportCity">
+        </div>
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> AirportCountry</label>
+            <input type="text" class="form-control" id="airportCountry" [(ngModel)]="airports.airportCountry" name="airportCountry">
+        </div>
+       
+
+        <button class="btn btn-success" type="submit">Submit</button>
+    </form>
+</div>
+

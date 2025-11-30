@@ -1,0 +1,61 @@
+<div class="form-group col-md-6 offset-md-3">
+    <h3> Update-Flight-Details </h3>
+
+    <form (ngSubmit)="onSubmit()">
+
+        <div >
+            <label> Flight Name</label>
+            <input type="text" class="form-control" id="flightName" [(ngModel)]="flight.flightName" name="flightName">
+        </div>
+
+        <div >
+            <label> FLight Number</label>
+            <input type="text" class="form-control" id="flightNumber" [(ngModel)]="flight.flightNumber"
+                name="flightNumber">
+        </div>
+        <div >
+            <label> Class Of Journey</label>
+            <input type="text" class="form-control" id="classOfJourney" [(ngModel)]="flight.classOfJourney"
+                name="classOfJourney">
+        </div>
+
+
+
+
+        <div >
+            <label> destination</label>
+            <input type="text" class="form-control" id="destination" [(ngModel)]="flight.destination"
+                name="destination">
+        </div>
+
+        <div >
+            <label> source</label>
+            <input type="text" class="form-control" id="source" [(ngModel)]="flight.source" name="source">
+        </div>
+
+
+
+
+        <div >
+            <label> Ticket Cost</label>
+            <input type="text" class="form-control" id="ticketCost" [(ngModel)]="flight.ticketCost" name="ticketCost">
+        </div>
+
+        
+        <div >
+            <label> Rating</label>
+            <input type="text" class="form-control" id="rating" [(ngModel)]="flight.rating" name="rating">
+        </div><br>
+        <div>
+            <label> Type Of flight:</label>
+            <input class="form-check-input" type="radio" name="isDomestic" [(ngModel)]="flight.isDomestic"
+                value="true" />
+            <label class="form-check-label">Domestic flight</label>
+            <input class="form-check-input" type="radio" name="isDomestic" [(ngModel)]="flight.isDomestic"
+                value="false" />
+            <label class="form-check-label">Non Domestic flight</label>
+        </div>
+        <button class="btn btn-success" type="Submit">Submit</button>
+
+    </form>
+</div>

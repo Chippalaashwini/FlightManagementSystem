@@ -1,0 +1,49 @@
+<div class="col-md-6 offset-md-3 flight-form">
+    <h3>Add Flight</h3>
+    <form (ngSubmit)="onSubmit()">
+        
+    
+
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> Flight Name</label>
+            <input type="text" class="form-control" id="flightName" [(ngModel)]="flights.flightName" name="flightName">
+        </div>
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> Flight Number</label>
+            <input type="text" class="form-control" id="flightName" [(ngModel)]="flights.flightName" name="flightName">
+        </div>
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> ClassOfJourney</label>
+            <input type="text" class="form-control" id="flightName" [(ngModel)]="flights.flightName" name="flightName">
+        </div>
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> Source</label>
+            <input type="text" class="form-control" id="flightName" [(ngModel)]="flights.flightName" name="flightName">
+        </div>
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> Destination</label>
+            <input type="text" class="form-control" id="flightName" [(ngModel)]="flights.flightName" name="flightName">
+        </div>
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> Rating</label>
+            <input type="text" class="form-control" id="flightName" [(ngModel)]="flights.flightName" name="flightName">
+        </div>
+        <div class="form-group">
+            <label><i class="fas fa-plane"></i> Ticket Cost</label>
+            <input type="text" class="form-control" id="flightName" [(ngModel)]="flights.flightName" name="flightName">
+        </div>
+        <!-- Add similar form fields with icons -->
+        <div class="form-check">
+            <label><i class="fas fa-plane"></i> Type Of Flight:</label>
+            <input class="form-check-input" type="radio" name="isDomestic" [(ngModel)]="flights.isDomestic"
+                value="true" />
+            <label class="form-check-label">Domestic Flight</label>
+            <input class="form-check-input" type="radio" name="isDomestic" [(ngModel)]="flights.isDomestic"
+                value="false" />
+            <label class="form-check-label">Non-Domestic Flight</label>
+        </div>
+
+
+        <button class="btn btn-success" type="submit">Submit</button>
+    </form>
+</div>

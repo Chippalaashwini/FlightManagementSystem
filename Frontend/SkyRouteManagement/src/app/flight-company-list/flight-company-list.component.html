@@ -1,0 +1,57 @@
+<h2>  Company List </h2>
+
+<div class="list row">
+  <div class="col-md-8">
+    <div class="input-group mb-3">
+      <input type="text" class="form-control" placeholder="Search by company name" [(ngModel)]="companyName" />
+      <div class="input-group-append">
+        <button class="btn btn-outline-secondary" type="button" (click)="searchByCompanyName()">
+          Search
+        </button>
+        </div>
+      </div>
+    </div>
+</div>
+<table class = "table table-striped">
+    <thead>
+        <tr>
+            <th> CompanyName</th>
+            <th> FounderName  </th>
+  
+            <th> EstablishedYear</th>
+            <th> YearsOfService</th>
+           
+            
+           
+           
+            <th> Actions</th>
+            
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor = "let flightCompany of flightCompanies" >
+            <td> {{ flightCompany.companyName }} </td>
+            <td> {{ flightCompany.founderName }} </td>
+            
+          
+            <td> {{ flightCompany.establishedYear }} </td>
+            <td> {{ flightCompany.yearsOfService}} </td>
+            
+            
+            
+
+            <td>
+              <button (click) = "viewCompany(flightCompany.companyId)" class = "btn btn-info" style="margin-left: 10px"><i class="bi bi-eye"></i></button> 
+              <button (click) = "deleteCompany(flightCompany.companyId)" class = "btn btn-danger" style="margin-left: 10px"><i class="bi bi-trash-fill"></i></button>
+              <button (click) = "updateCompany(flightCompany.companyId)" class = "btn btn-info"><i class="bi bi-pencil-square"></i></button>
+                
+                
+            </td>
+        </tr>
+        <tr *ngIf="flightCompanies.length !== 0">
+          <button class="m-3 btnOne btn-sm btn-danger" (click)="removeAllCompanies()">
+                Remove All
+              </button>
+        </tr>
+    </tbody>
+</table>

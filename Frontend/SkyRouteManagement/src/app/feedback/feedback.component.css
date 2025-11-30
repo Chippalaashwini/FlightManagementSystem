@@ -1,0 +1,77 @@
+/* Reset default styles and apply a base font-family */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Create a card-like container */
+form {
+    max-width: 400px;
+    margin: 50px auto; /* Centered with some margin on top and bottom */
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: rgb(72, 141, 68);
+
+}
+
+/* Hover effect for the form */
+form:hover {
+    transform: translateY(-10px); /* moves the card up slightly */
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15); /* deeper shadow on hover */
+}
+
+/* Style form elements */
+form div {
+    margin-bottom: 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+select {
+    cursor: pointer;
+}
+
+/* Style the submit button */
+button[type="submit"] {
+    background-color: #007BFF;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Adjust the spacing for the rating input */
+input[type="number"] {
+    width: 50px;
+}
+
+/* Optional: Add some spacing to the top of the form */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
